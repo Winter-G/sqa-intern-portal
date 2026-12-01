@@ -1,5 +1,16 @@
 [
   {
+    "id": "e7ca40dc6fd67ee3d215",
+    "title": "Unpaid Internship- AI-Stable diffusion & Generative AI Image generation",
+    "company": "IndieKidz GmbH",
+    "location": "Remote (Worldwide)",
+    "source": "Arbeitnow",
+    "url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-414857",
+    "description": "About Us We are building Occibo (occibo.com), an AI-powered SaaS app that helps children’s book creators go from raw manuscript to print-ready output fast. We are looking for a student intern (Unpaid mandatory Internship) who wants hands on work in image generation, LoRA training, multimodal systems, and fast experimentation. What You Will Work On Image generation experiments for children’s book illustration workflows, style consistency, character consistency, page by page art direction. Dataset building and curation , reference collection, captioning, prompt sets, quality checks, bias and safety checks. LoRA training and evaluation , style LoRAs, character LoRAs, control of pose, composition, and repeatable outputs. Prompting systems and automated prompt generation , templates, constraints, negative prompts, reproducibility. Multimodal agentic workflows using Langchain/Langgraph or any other agentic framework, linking manuscript context to visual briefs, retrieval of reference guides, image and text grounding. Rapid testing harness , A, B comparisons, scoring rubrics, human review loops, failure analysis, iteration logs. LLMOps and MLOps basics , experiment tracking, model version",
+    "posted_date": "2026-11-30T14:30:52+00:00",
+    "first_seen": "2026-12-01T05:23:29.829303+00:00"
+  },
+  {
     "id": "35b3b36f5ed99469341c",
     "title": "AI Agent Builder Intern (Student Project / 3- 6 Months)",
     "company": "Transreport Limited",
